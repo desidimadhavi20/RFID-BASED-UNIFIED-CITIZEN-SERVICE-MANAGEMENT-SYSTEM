@@ -52,22 +52,22 @@ Custom Graphics: Built-in CGRAM design templates inject custom validation marks 
 The system relies on an external AT25LC512 (512Kbit / 64KB) EEPROM over SPI0 to maintain persistent user states.
 Below is the mapping map designed to keep system parameters persistent across power cycles:
 Hex Memory Address	Data Field description	Default Value / Boot Configuration
-`0x0000`	Magic Validation Byte	Initialized to `0xC6` (triggers default values on first boot)
-`0x0010 - 0x0011`	User 1 (Pooja) ATM Balance (16-bit)	`10000`
-`0x0012 - 0x0013`	User 2 (Madhu) ATM Balance (16-bit)	`450`
-`0x0014 - 0x0015`	User 3 (Nikki) ATM Balance (16-bit)	`5000`
-`0x0020`	User 1 Vote Registration Code	`0x00` (Not Voted)
-`0x0021`	User 2 Vote Registration Code	`0x02` (Voted for INC)
-`0x0022`	User 3 Vote Registration Code	`0x00` (Not Voted)
-`0x0030 - 0x0033`	User 1 Login PIN (4 characters)	`"1234"`
-`0x0034 - 0x0037`	User 2 Login PIN (4 characters)	`"1234"`
-`0x0038 - 0x003B`	User 3 Login PIN (4 characters)	`"1234"`
-`0x0040 - 0x0043`	User 1 ATM Security PIN (4 chars)	`"1234"`
-`0x0044 - 0x0047`	User 2 ATM Security PIN (4 chars)	`"1234"`
-`0x0048 - 0x004B`	User 3 ATM Security PIN (4 chars)	`"1234"`
-`0x0050`	User 1 Loss/Blocked Status byte	`0x00` (Active)
-`0x0051`	User 2 Loss/Blocked Status byte	`0x00` (Active)
-`0x0052`	User 3 Loss/Blocked Status byte	`0x00` (Active)
+0x0000	Magic Validation Byte	Initialized to `0xC6` (triggers default values on first boot)
+0x0010 - 0x0011`	User 1 (Pooja) ATM Balance (16-bit)	`10000`
+0x0012 - 0x0013`	User 2 (Madhu) ATM Balance (16-bit)	`450`
+0x0014 - 0x0015`	User 3 (Nikki) ATM Balance (16-bit)	`5000`
+0x0020	User 1 Vote Registration Code	`0x00` (Not Voted)
+0x0021	User 2 Vote Registration Code	`0x02` (Voted for INC)
+0x0022	User 3 Vote Registration Code	`0x00` (Not Voted)
+0x0030 - 0x0033`	User 1 Login PIN (4 characters)	`"1234"`
+0x0034 - 0x0037`	User 2 Login PIN (4 characters)	`"1234"`
+0x0038 - 0x003B`	User 3 Login PIN (4 characters)	`"1234"`
+0x0040 - 0x0043`	User 1 ATM Security PIN (4 chars)	`"1234"`
+0x0044 - 0x0047`	User 2 ATM Security PIN (4 chars)	`"1234"`
+0x0048 - 0x004B`	User 3 ATM Security PIN (4 chars)	`"1234"`
+0x0050	User 1 Loss/Blocked Status byte	0x00 (Active)
+0x0051	User 2 Loss/Blocked Status byte	0x00 (Active)
+0x0052	User 3 Loss/Blocked Status byte	0x00 (Active)
 ---
 🛠️ Low-Level Drivers & Implementation
 1. UART0 (RFID Transceiver Driver)
