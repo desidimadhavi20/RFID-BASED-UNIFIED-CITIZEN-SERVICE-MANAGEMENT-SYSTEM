@@ -3,6 +3,7 @@
 ![Language](https://img.shields.io/badge/Language-Embedded%20C-orange.svg)
 ![IDE](https://img.shields.io/badge/IDE-Keil%20uVision-green.svg)
 ![Status](https://img.shields.io/badge/Status-Complete-success.svg)
+
 An advanced embedded system project built on the LPC2148 (ARM7TDMI-S) microcontroller. This project implements a comprehensive Unified Citizen System, integrating critical utility databases and financial services into a single multi-purpose RFID smart card interface.
 By scanning a unique citizen RFID card, authenticated users can access their Banking (ATM), Voting, Driving License status, and PAN details seamlessly through an interactive LCD and Keypad interface.
 ---
